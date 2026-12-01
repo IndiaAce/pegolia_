@@ -1,10 +1,11 @@
-# 🛡️ Email Security Trends – Updated 2026-11-30
+# 🛡️ Email Security Trends – Updated 2026-12-01
 
 ## 📰 Hacker News
 - [Show HN: Secure email infra for AI agents](https://blueping.dev/) — 2026-11-30T17:20
 - [Ask HN: Microsoft Safe Links Resolution](https://news.ycombinator.com/item?id=50702123) — 2026-11-30T16:41
 - [Remus malware steals Gmail messages via fake Google Sheets extension](https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/) — 2026-11-30T12:03
 - [Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)](https://keen.cloud) — 2026-11-30T05:17
+- [Ask HN: Security for the Small Developer](https://news.ycombinator.com/item?id=50650947) — 2026-11-26T03:09
 - [Email security of the 100k most-visited websites](https://infranest.io/research/email-security-2026/) — 2026-11-24T20:31
 - [Security incident affecting Todoist accounts](https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026) — 2026-11-24T20:11
 - [Show HN: StoryPass – I turned my mom's paper game into a password generator](https://usestorypass.com/) — 2026-11-24T13:57
@@ -20,7 +21,6 @@
 - [CoderPad Reports a Security Breach](https://news.ycombinator.com/item?id=50435929) — 2026-11-10T04:05
 - [Show HN: Solous, a journaling app like a social media for emotions inside of you](https://solous.net/) — 2026-11-07T14:34
 - [Barracuda ESG pre-auth remote root (CVE-2026-116606)](https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/) — 2026-11-05T21:58
-- [Show HN: Securing GrokBot](https://news.ycombinator.com/item?id=50380651) — 2026-11-05T15:51
 
 ## 📰 Proofpoint
 - [18 Outdated Identity And Access Management Assumptions To Retire](https://www.proofpoint.com/us/newsroom/news/18-outdated-identity-and-access-management-assumptions-retire) — 10 Nov 2026 20:4
