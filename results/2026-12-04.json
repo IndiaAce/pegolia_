@@ -73,12 +73,6 @@
   },
   {
     "source": "Hacker News",
-    "title": "Show HN: Tweakable \u2013 malleable desktop apps you reshape with their built-in AI",
-    "link": "https://tweakable.app",
-    "published": "2026-12-01T12:58:55Z"
-  },
-  {
-    "source": "Hacker News",
     "title": "Show HN: Secure email infra for AI agents",
     "link": "https://blueping.dev/",
     "published": "2026-11-30T17:20:56Z"
@@ -178,5 +172,11 @@
     "title": "Show HN: Solous, a journaling app like a social media for emotions inside of you",
     "link": "https://solous.net/",
     "published": "2026-11-07T14:34:40Z"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Barracuda ESG pre-auth remote root (CVE-2026-116606)",
+    "link": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
+    "published": "2026-11-05T21:58:45Z"
   }
 ]
