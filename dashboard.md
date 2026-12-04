@@ -1,6 +1,7 @@
-# 🛡️ Email Security Trends – Updated 2026-12-03
+# 🛡️ Email Security Trends – Updated 2026-12-04
 
 ## 📰 Hacker News
+- [Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude](https://github.com/gkasinath2020/dney-guard-chrome) — 2026-12-03T22:28
 - [State of email and domain security in the topk sites](https://httpfy.io/research/email-security-2026-12) — 2026-12-02T02:17
 - [Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI](https://tweakable.app) — 2026-12-01T12:58
 - [Show HN: Secure email infra for AI agents](https://blueping.dev/) — 2026-11-30T17:20
@@ -12,6 +13,7 @@
 - [Why are so many services using email magic links for login?](https://news.ycombinator.com/item?id=50625996) — 2026-11-24T09:53
 - [Tell HN: OpenRouter – "Requests you sent to MiniMax models may have been read"](https://news.ycombinator.com/item?id=50591694) — 2026-11-21T17:46
 - [Tell HN: OpenRouter prompts to Minimax may have been read](https://news.ycombinator.com/item?id=50585962) — 2026-11-21T04:31
+- [Portkey Security Incident](https://news.ycombinator.com/item?id=50585039) — 2026-11-21T01:52
 - [Show HN: A dashboard my wife is finally interested in](https://github.com/sourpatchdad/patchboard) — 2026-11-17T16:59
 - [Humble Bundle Undergoes a Vibecoded-Looking Redesign](https://kotaku.com/humble-bundle-vibe-coded-ai-redesign-account-security-password-email-2000756085) — 2026-11-12T10:53
 - [Show HN: TripCoral – Free itinerary and live updates from public flight data](https://www.tripcoral.com/) — 2026-11-12T07:55
@@ -19,10 +21,9 @@
 - [Tell HN: Notion AI chat sessions have been exposed via Fireworks AI hack](https://news.ycombinator.com/item?id=50436636) — 2026-11-10T06:00
 - [CoderPad Reports a Security Breach](https://news.ycombinator.com/item?id=50435929) — 2026-11-10T04:05
 - [Show HN: Solous, a journaling app like a social media for emotions inside of you](https://solous.net/) — 2026-11-07T14:34
-- [Barracuda ESG pre-auth remote root (CVE-2026-116606)](https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/) — 2026-11-05T21:58
-- [Show HN: Securing GrokBot](https://news.ycombinator.com/item?id=50380651) — 2026-11-05T15:51
 
 ## 📰 Proofpoint
+- [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security) — 03 Dec 2026 11:1
 - [18 Outdated Identity And Access Management Assumptions To Retire](https://www.proofpoint.com/us/newsroom/news/18-outdated-identity-and-access-management-assumptions-retire) — 10 Nov 2026 20:4
 - [French officials blame Iran for refrigerator hacks, vow retaliation](https://www.proofpoint.com/us/newsroom/news/french-officials-blame-iran-refrigerator-hacks-vow-retaliation) — 09 Nov 2026 20:4
 - [Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition) — 01 Nov 2026 20:4
@@ -32,5 +33,4 @@
 - [Proofpoint CEO Sumit Dhawan On ‘Market-Changing’ $6.3B Varonis Deal, IPO Goal](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-market-changing-63b-varonis-deal-ipo-goal) — 16 Oct 2026 15:4
 - [Proofpoint CEO on acquiring Varonis for $6.3B: ‘Opportunities like this don’t come every day’](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-acquiring-varonis-63b-opportunities-dont-come-every-day) — 16 Oct 2026 13:5
 - [Thoma Bravo's Proofpoint to buy Varonis Systems in $6.3 billion all-cash deal](https://www.proofpoint.com/us/newsroom/news/thoma-bravos-proofpoint-buy-varonis-systems-63-billion-all-cash-deal) — 15 Oct 2026 14:2
-- [Proofpoint to Acquire Varonis in $6.3 Billion Cybersecurity Deal](https://www.proofpoint.com/us/newsroom/news/proofpoint-acquire-varonis-63-billion-cybersecurity-deal) — 15 Oct 2026 14:2
 
