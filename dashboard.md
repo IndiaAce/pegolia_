@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-04
+# 🛡️ Email Security Trends – Updated 2026-12-05
 
 ## 📰 Hacker News
 - [Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude](https://github.com/gkasinath2020/dney-guard-chrome) — 2026-12-03T22:28
@@ -24,13 +24,13 @@
 
 ## 📰 Proofpoint
 - [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security) — 03 Dec 2026 11:1
+- [AI Speeds Patching, Raises Outage Risks: Expert](https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert) — 20 Nov 2026 12:3
+- [Designing for Resilience in the AI Era](https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era) — 18 Nov 2026 12:2
+- [As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears](https://www.proofpoint.com/us/newsroom/news/trump-goes-china-ai-tensions-surge-amid-spying-and-safety-fears) — 17 Nov 2026 12:3
 - [18 Outdated Identity And Access Management Assumptions To Retire](https://www.proofpoint.com/us/newsroom/news/18-outdated-identity-and-access-management-assumptions-retire) — 10 Nov 2026 20:4
 - [French officials blame Iran for refrigerator hacks, vow retaliation](https://www.proofpoint.com/us/newsroom/news/french-officials-blame-iran-refrigerator-hacks-vow-retaliation) — 09 Nov 2026 20:4
 - [Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition) — 01 Nov 2026 20:4
 - [Proofpoint Introduces Flex to Help Customers Invest with Confidence as Security Needs Evolve](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-introduces-flex-help-customers-invest-confidence-security-needs) — 28 Oct 2026 09:2
 - [Proofpoint Joins Microsoft Integrated Cloud Email Security (ICES) Ecosystem](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-joins-microsoft-integrated-cloud-email-security-ices-ecosystem) — 26 Oct 2026 16:1
 - [How Proofpoint, Varonis Hope to Secure AI Data Life Cycle](https://www.proofpoint.com/us/newsroom/news/how-proofpoint-varonis-hope-secure-ai-data-life-cycle) — 23 Oct 2026 20:4
-- [Proofpoint CEO Sumit Dhawan On ‘Market-Changing’ $6.3B Varonis Deal, IPO Goal](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-market-changing-63b-varonis-deal-ipo-goal) — 16 Oct 2026 15:4
-- [Proofpoint CEO on acquiring Varonis for $6.3B: ‘Opportunities like this don’t come every day’](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-acquiring-varonis-63b-opportunities-dont-come-every-day) — 16 Oct 2026 13:5
-- [Thoma Bravo's Proofpoint to buy Varonis Systems in $6.3 billion all-cash deal](https://www.proofpoint.com/us/newsroom/news/thoma-bravos-proofpoint-buy-varonis-systems-63-billion-all-cash-deal) — 15 Oct 2026 14:2
 
