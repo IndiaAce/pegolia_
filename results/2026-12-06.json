@@ -139,12 +139,6 @@
   },
   {
     "source": "Hacker News",
-    "title": "Portkey Security Incident",
-    "link": "https://news.ycombinator.com/item?id=50585039",
-    "published": "2026-11-21T01:52:04Z"
-  },
-  {
-    "source": "Hacker News",
     "title": "Show HN: A dashboard my wife is finally interested in",
     "link": "https://github.com/sourpatchdad/patchboard",
     "published": "2026-11-17T16:59:52Z"
@@ -178,5 +172,11 @@
     "title": "CoderPad Reports a Security Breach",
     "link": "https://news.ycombinator.com/item?id=50435929",
     "published": "2026-11-10T04:05:15Z"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Solous, a journaling app like a social media for emotions inside of you",
+    "link": "https://solous.net/",
+    "published": "2026-11-07T14:34:40Z"
   }
 ]

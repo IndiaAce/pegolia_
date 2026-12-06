@@ -14,13 +14,13 @@
 - [Why are so many services using email magic links for login?](https://news.ycombinator.com/item?id=50625996) — 2026-11-24T09:53
 - [Tell HN: OpenRouter – "Requests you sent to MiniMax models may have been read"](https://news.ycombinator.com/item?id=50591694) — 2026-11-21T17:46
 - [Tell HN: OpenRouter prompts to Minimax may have been read](https://news.ycombinator.com/item?id=50585962) — 2026-11-21T04:31
-- [Portkey Security Incident](https://news.ycombinator.com/item?id=50585039) — 2026-11-21T01:52
 - [Show HN: A dashboard my wife is finally interested in](https://github.com/sourpatchdad/patchboard) — 2026-11-17T16:59
 - [Humble Bundle Undergoes a Vibecoded-Looking Redesign](https://kotaku.com/humble-bundle-vibe-coded-ai-redesign-account-security-password-email-2000756085) — 2026-11-12T10:53
 - [Show HN: TripCoral – Free itinerary and live updates from public flight data](https://www.tripcoral.com/) — 2026-11-12T07:55
 - [Show HN: Zumungo – AI-driven home automation](https://zumungo.com/get-started.html) — 2026-11-11T21:58
 - [Tell HN: Notion AI chat sessions have been exposed via Fireworks AI hack](https://news.ycombinator.com/item?id=50436636) — 2026-11-10T06:00
 - [CoderPad Reports a Security Breach](https://news.ycombinator.com/item?id=50435929) — 2026-11-10T04:05
+- [Show HN: Solous, a journaling app like a social media for emotions inside of you](https://solous.net/) — 2026-11-07T14:34
 
 ## 📰 Proofpoint
 - [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security) — 03 Dec 2026 11:1
