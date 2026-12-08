@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-07
+# 🛡️ Email Security Trends – Updated 2026-12-08
 
 ## 📰 Hacker News
 - [Fraudulent MDM Enrollment](https://news.ycombinator.com/item?id=50780608) — 2026-12-06T03:25
