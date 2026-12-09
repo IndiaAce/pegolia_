@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Ask HN: Sorry, you have been blocked \u2013 Cloudflare",
+    "link": "https://news.ycombinator.com/item?id=50820133",
+    "published": "2026-12-09T08:37:47Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Fraudulent MDM Enrollment",
     "link": "https://news.ycombinator.com/item?id=50780608",
     "published": "2026-12-06T03:25:14Z"
@@ -172,11 +178,5 @@
     "title": "CoderPad Reports a Security Breach",
     "link": "https://news.ycombinator.com/item?id=50435929",
     "published": "2026-11-10T04:05:15Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Solous, a journaling app like a social media for emotions inside of you",
-    "link": "https://solous.net/",
-    "published": "2026-11-07T14:34:40Z"
   }
 ]
