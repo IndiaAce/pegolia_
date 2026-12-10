@@ -1,6 +1,7 @@
-# 🛡️ Email Security Trends – Updated 2026-12-09
+# 🛡️ Email Security Trends – Updated 2026-12-10
 
 ## 📰 Hacker News
+- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
 - [Ask HN: Sorry, you have been blocked – Cloudflare](https://news.ycombinator.com/item?id=50820133) — 2026-12-09T08:37
 - [Fraudulent MDM Enrollment](https://news.ycombinator.com/item?id=50780608) — 2026-12-06T03:25
 - [OpenHands Cloud Security Incident (Dec 3, 2026)](https://news.ycombinator.com/item?id=50770897) — 2026-12-05T06:29
@@ -20,7 +21,6 @@
 - [Show HN: TripCoral – Free itinerary and live updates from public flight data](https://www.tripcoral.com/) — 2026-11-12T07:55
 - [Show HN: Zumungo – AI-driven home automation](https://zumungo.com/get-started.html) — 2026-11-11T21:58
 - [Tell HN: Notion AI chat sessions have been exposed via Fireworks AI hack](https://news.ycombinator.com/item?id=50436636) — 2026-11-10T06:00
-- [CoderPad Reports a Security Breach](https://news.ycombinator.com/item?id=50435929) — 2026-11-10T04:05
 
 ## 📰 Proofpoint
 - [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security) — 03 Dec 2026 11:1
