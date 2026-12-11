@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Show HN: Self-hosted email security for mail you haven't read",
+    "link": "https://dokimasia.dev",
+    "published": "2026-12-11T09:50:37Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "AI coding tools' co-author lines credit random GitHub users",
     "link": "https://news.ycombinator.com/item?id=50837099",
     "published": "2026-12-10T12:09:24Z"
@@ -172,11 +178,5 @@
     "title": "Show HN: TripCoral \u2013 Free itinerary and live updates from public flight data",
     "link": "https://www.tripcoral.com/",
     "published": "2026-11-12T07:55:25Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Zumungo \u2013 AI-driven home automation",
-    "link": "https://zumungo.com/get-started.html",
-    "published": "2026-11-11T21:58:28Z"
   }
 ]
