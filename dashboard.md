@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-11
+# 🛡️ Email Security Trends – Updated 2026-12-12
 
 ## 📰 Hacker News
 - [Show HN: Self-hosted email security for mail you haven't read](https://dokimasia.dev) — 2026-12-11T09:50
