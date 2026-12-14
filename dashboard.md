@@ -1,6 +1,7 @@
 # 🛡️ Email Security Trends – Updated 2026-12-14
 
 ## 📰 Hacker News
+- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com) — 2026-12-14T15:50
 - [Show HN: Self-hosted email security for mail you haven't read](https://dokimasia.dev) — 2026-12-11T09:50
 - [AI coding tools' co-author lines credit random GitHub users](https://news.ycombinator.com/item?id=50837099) — 2026-12-10T12:09
 - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
@@ -9,6 +10,7 @@
 - [OpenHands Cloud Security Incident (Dec 3, 2026)](https://news.ycombinator.com/item?id=50770897) — 2026-12-05T06:29
 - [Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude](https://github.com/gkasinath2020/dney-guard-chrome) — 2026-12-03T22:28
 - [State of email and domain security in the topk sites](https://httpfy.io/research/email-security-2026-12) — 2026-12-02T02:17
+- [Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI](https://tweakable.app) — 2026-12-01T12:58
 - [Show HN: Secure email infra for AI agents](https://blueping.dev/) — 2026-11-30T17:20
 - [Ask HN: Microsoft Safe Links Resolution](https://news.ycombinator.com/item?id=50702123) — 2026-11-30T16:41
 - [Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)](https://keen.cloud) — 2026-11-30T05:17
@@ -19,10 +21,10 @@
 - [Tell HN: OpenRouter – "Requests you sent to MiniMax models may have been read"](https://news.ycombinator.com/item?id=50591694) — 2026-11-21T17:46
 - [Tell HN: OpenRouter prompts to Minimax may have been read](https://news.ycombinator.com/item?id=50585962) — 2026-11-21T04:31
 - [Show HN: A dashboard my wife is finally interested in](https://github.com/sourpatchdad/patchboard) — 2026-11-17T16:59
-- [Humble Bundle Undergoes a Vibecoded-Looking Redesign](https://kotaku.com/humble-bundle-vibe-coded-ai-redesign-account-security-password-email-2000756085) — 2026-11-12T10:53
-- [Show HN: TripCoral – Free itinerary and live updates from public flight data](https://www.tripcoral.com/) — 2026-11-12T07:55
 
 ## 📰 Proofpoint
+- [Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured) — 14 Dec 2026 13:5
+- [Proofpoint Launches Offer of $320 million  of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes) — 14 Dec 2026 04:1
 - [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security) — 03 Dec 2026 11:1
 - [AI Speeds Patching, Raises Outage Risks: Expert](https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert) — 20 Nov 2026 12:3
 - [Designing for Resilience in the AI Era](https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era) — 18 Nov 2026 12:2
@@ -31,6 +33,4 @@
 - [French officials blame Iran for refrigerator hacks, vow retaliation](https://www.proofpoint.com/us/newsroom/news/french-officials-blame-iran-refrigerator-hacks-vow-retaliation) — 09 Nov 2026 20:4
 - [Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition) — 01 Nov 2026 20:4
 - [Proofpoint Introduces Flex to Help Customers Invest with Confidence as Security Needs Evolve](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-introduces-flex-help-customers-invest-confidence-security-needs) — 28 Oct 2026 09:2
-- [Proofpoint Joins Microsoft Integrated Cloud Email Security (ICES) Ecosystem](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-joins-microsoft-integrated-cloud-email-security-ices-ecosystem) — 26 Oct 2026 16:1
-- [How Proofpoint, Varonis Hope to Secure AI Data Life Cycle](https://www.proofpoint.com/us/newsroom/news/how-proofpoint-varonis-hope-secure-ai-data-life-cycle) — 23 Oct 2026 20:4
 

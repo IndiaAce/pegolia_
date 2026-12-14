@@ -1,6 +1,18 @@
 [
   {
     "source": "Proofpoint",
+    "title": "Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031",
+    "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured",
+    "published": "14 Dec 2026 13:52:29"
+  },
+  {
+    "source": "Proofpoint",
+    "title": "Proofpoint Launches Offer of $320 million  of Additional 8.500% Senior Secured Notes due 2031",
+    "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes",
+    "published": "14 Dec 2026 04:14:04"
+  },
+  {
+    "source": "Proofpoint",
     "title": "Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security",
     "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
     "published": "03 Dec 2026 11:13:24"
@@ -48,16 +60,10 @@
     "published": "28 Oct 2026 09:25:36"
   },
   {
-    "source": "Proofpoint",
-    "title": "Proofpoint Joins Microsoft Integrated Cloud Email Security (ICES) Ecosystem",
-    "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-joins-microsoft-integrated-cloud-email-security-ices-ecosystem",
-    "published": "26 Oct 2026 16:14:47"
-  },
-  {
-    "source": "Proofpoint",
-    "title": "How Proofpoint, Varonis Hope to Secure AI Data Life Cycle",
-    "link": "https://www.proofpoint.com/us/newsroom/news/how-proofpoint-varonis-hope-secure-ai-data-life-cycle",
-    "published": "23 Oct 2026 20:46:52"
+    "source": "Hacker News",
+    "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+    "link": "https://agentjam.com",
+    "published": "2026-12-14T15:50:47Z"
   },
   {
     "source": "Hacker News",
@@ -106,6 +112,12 @@
     "title": "State of email and domain security in the topk sites",
     "link": "https://httpfy.io/research/email-security-2026-12",
     "published": "2026-12-02T02:17:54Z"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Tweakable \u2013 malleable desktop apps you reshape with their built-in AI",
+    "link": "https://tweakable.app",
+    "published": "2026-12-01T12:58:55Z"
   },
   {
     "source": "Hacker News",
@@ -166,17 +178,5 @@
     "title": "Show HN: A dashboard my wife is finally interested in",
     "link": "https://github.com/sourpatchdad/patchboard",
     "published": "2026-11-17T16:59:52Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Humble Bundle Undergoes a Vibecoded-Looking Redesign",
-    "link": "https://kotaku.com/humble-bundle-vibe-coded-ai-redesign-account-security-password-email-2000756085",
-    "published": "2026-11-12T10:53:32Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: TripCoral \u2013 Free itinerary and live updates from public flight data",
-    "link": "https://www.tripcoral.com/",
-    "published": "2026-11-12T07:55:25Z"
   }
 ]
