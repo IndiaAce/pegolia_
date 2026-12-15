@@ -1,7 +1,7 @@
-# 🛡️ Email Security Trends – Updated 2026-12-14
+# 🛡️ Email Security Trends – Updated 2026-12-15
 
 ## 📰 Hacker News
-- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com) — 2026-12-14T15:50
+- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) — 2026-12-14T15:50
 - [Show HN: Self-hosted email security for mail you haven't read](https://dokimasia.dev) — 2026-12-11T09:50
 - [AI coding tools' co-author lines credit random GitHub users](https://news.ycombinator.com/item?id=50837099) — 2026-12-10T12:09
 - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
