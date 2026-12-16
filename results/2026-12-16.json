@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+    "link": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+    "published": "2026-12-16T13:10:15Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Show HN: Terno \u2013 a local email client for Mac, Windows and Linux",
     "link": "https://terno.app/",
     "published": "2026-12-15T20:20:17Z"
@@ -124,12 +130,6 @@
     "title": "State of email and domain security in the topk sites",
     "link": "https://httpfy.io/research/email-security-2026-12",
     "published": "2026-12-02T02:17:54Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Tweakable \u2013 malleable desktop apps you reshape with their built-in AI",
-    "link": "https://tweakable.app",
-    "published": "2026-12-01T12:58:55Z"
   },
   {
     "source": "Hacker News",

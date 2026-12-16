@@ -1,6 +1,7 @@
 # 🛡️ Email Security Trends – Updated 2026-12-16
 
 ## 📰 Hacker News
+- [Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd) — 2026-12-16T13:10
 - [Show HN: Terno – a local email client for Mac, Windows and Linux](https://terno.app/) — 2026-12-15T20:20
 - [Sendwithus security incident affecting customer credentials](https://news.ycombinator.com/item?id=50907751) — 2026-12-15T17:24
 - [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) — 2026-12-14T15:50
@@ -12,7 +13,6 @@
 - [OpenHands Cloud Security Incident (Dec 3, 2026)](https://news.ycombinator.com/item?id=50770897) — 2026-12-05T06:29
 - [Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude](https://github.com/gkasinath2020/dney-guard-chrome) — 2026-12-03T22:28
 - [State of email and domain security in the topk sites](https://httpfy.io/research/email-security-2026-12) — 2026-12-02T02:17
-- [Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI](https://tweakable.app) — 2026-12-01T12:58
 - [Show HN: Secure email infra for AI agents](https://blueping.dev/) — 2026-11-30T17:20
 - [Ask HN: Microsoft Safe Links Resolution](https://news.ycombinator.com/item?id=50702123) — 2026-11-30T16:41
 - [Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)](https://keen.cloud) — 2026-11-30T05:17
