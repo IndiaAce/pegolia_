@@ -1,6 +1,7 @@
-# 🛡️ Email Security Trends – Updated 2026-12-16
+# 🛡️ Email Security Trends – Updated 2026-12-17
 
 ## 📰 Hacker News
+- [Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing](https://collectivvsa.com/) — 2026-12-17T01:06
 - [Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd) — 2026-12-16T13:10
 - [Show HN: Terno – a local email client for Mac, Windows and Linux](https://terno.app/) — 2026-12-15T20:20
 - [Sendwithus security incident affecting customer credentials](https://news.ycombinator.com/item?id=50907751) — 2026-12-15T17:24
@@ -20,7 +21,6 @@
 - [Security incident affecting Todoist accounts](https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026) — 2026-11-24T20:11
 - [Show HN: StoryPass – I turned my mom's paper game into a password generator](https://usestorypass.com/) — 2026-11-24T13:57
 - [Why are so many services using email magic links for login?](https://news.ycombinator.com/item?id=50625996) — 2026-11-24T09:53
-- [Tell HN: OpenRouter – "Requests you sent to MiniMax models may have been read"](https://news.ycombinator.com/item?id=50591694) — 2026-11-21T17:46
 
 ## 📰 Proofpoint
 - [Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured) — 14 Dec 2026 13:5
