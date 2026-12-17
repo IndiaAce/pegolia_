@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "published": "2026-12-17T17:43:42Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Show HN: Mailspring 2.0 \u2013 Sandboxed email plugins with local AI",
     "link": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
     "published": "2026-12-17T16:00:55Z"
@@ -172,11 +178,5 @@
     "title": "Security incident affecting Todoist accounts",
     "link": "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026",
     "published": "2026-11-24T20:11:28Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: StoryPass \u2013 I turned my mom's paper game into a password generator",
-    "link": "https://usestorypass.com/",
-    "published": "2026-11-24T13:57:12Z"
   }
 ]
