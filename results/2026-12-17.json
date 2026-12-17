@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Show HN: Mailspring 2.0 \u2013 Sandboxed email plugins with local AI",
+    "link": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
+    "published": "2026-12-17T16:00:55Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
     "link": "https://collectivvsa.com/",
     "published": "2026-12-17T01:06:30Z"
@@ -172,11 +178,5 @@
     "title": "Show HN: StoryPass \u2013 I turned my mom's paper game into a password generator",
     "link": "https://usestorypass.com/",
     "published": "2026-11-24T13:57:12Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Why are so many services using email magic links for login?",
-    "link": "https://news.ycombinator.com/item?id=50625996",
-    "published": "2026-11-24T09:53:26Z"
   }
 ]
