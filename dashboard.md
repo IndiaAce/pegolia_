@@ -1,6 +1,7 @@
 # 🛡️ Email Security Trends – Updated 2026-12-18
 
 ## 📰 Hacker News
+- [Ask HN: Freshbooks Outage, and Alternatives](https://news.ycombinator.com/item?id=50955234) — 2026-12-18T18:21
 - [Pipedream Workflows will not be restored](https://news.ycombinator.com/item?id=50943808) — 2026-12-17T22:24
 - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) — 2026-12-17T17:43
 - [Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI](https://github.com/Foundry376/Mailspring/blob/master/README.md) — 2026-12-17T16:00
@@ -20,7 +21,6 @@
 - [Show HN: Secure email infra for AI agents](https://blueping.dev/) — 2026-11-30T17:20
 - [Ask HN: Microsoft Safe Links Resolution](https://news.ycombinator.com/item?id=50702123) — 2026-11-30T16:41
 - [Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)](https://keen.cloud) — 2026-11-30T05:17
-- [Email security of the 100k most-visited websites](https://infranest.io/research/email-security-2026/) — 2026-11-24T20:31
 
 ## 📰 Proofpoint
 - [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire) — 16 Dec 2026 14:2
