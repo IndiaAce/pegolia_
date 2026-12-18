@@ -1,6 +1,7 @@
-# 🛡️ Email Security Trends – Updated 2026-12-17
+# 🛡️ Email Security Trends – Updated 2026-12-18
 
 ## 📰 Hacker News
+- [Pipedream Workflows will not be restored](https://news.ycombinator.com/item?id=50943808) — 2026-12-17T22:24
 - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) — 2026-12-17T17:43
 - [Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI](https://github.com/Foundry376/Mailspring/blob/master/README.md) — 2026-12-17T16:00
 - [Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing](https://collectivvsa.com/) — 2026-12-17T01:06
@@ -20,17 +21,16 @@
 - [Ask HN: Microsoft Safe Links Resolution](https://news.ycombinator.com/item?id=50702123) — 2026-11-30T16:41
 - [Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)](https://keen.cloud) — 2026-11-30T05:17
 - [Email security of the 100k most-visited websites](https://infranest.io/research/email-security-2026/) — 2026-11-24T20:31
-- [Security incident affecting Todoist accounts](https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026) — 2026-11-24T20:11
 
 ## 📰 Proofpoint
+- [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire) — 16 Dec 2026 14:2
 - [Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured) — 14 Dec 2026 13:5
 - [Proofpoint Launches Offer of $320 million  of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes) — 14 Dec 2026 04:1
+- [ISMG Security Report: AI-Assisted Phishing Gets Real](https://www.proofpoint.com/us/newsroom/news/ismg-security-report-ai-assisted-phishing-gets-real) — 11 Dec 2026 14:2
+- [The Hidden AI Agents Putting Enterprise Security At Risk](https://www.proofpoint.com/us/newsroom/news/hidden-ai-agents-putting-enterprise-security-risk) — 08 Dec 2026 14:2
 - [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security) — 03 Dec 2026 11:1
+- [CRN’s 2026 Products Of The Year: Security—Email and Web Security](https://www.proofpoint.com/us/newsroom/news/crns-2026-products-year-security-email-and-web-security) — 30 Nov 2026 14:2
 - [AI Speeds Patching, Raises Outage Risks: Expert](https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert) — 20 Nov 2026 12:3
 - [Designing for Resilience in the AI Era](https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era) — 18 Nov 2026 12:2
 - [As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears](https://www.proofpoint.com/us/newsroom/news/trump-goes-china-ai-tensions-surge-amid-spying-and-safety-fears) — 17 Nov 2026 12:3
-- [18 Outdated Identity And Access Management Assumptions To Retire](https://www.proofpoint.com/us/newsroom/news/18-outdated-identity-and-access-management-assumptions-retire) — 10 Nov 2026 20:4
-- [French officials blame Iran for refrigerator hacks, vow retaliation](https://www.proofpoint.com/us/newsroom/news/french-officials-blame-iran-refrigerator-hacks-vow-retaliation) — 09 Nov 2026 20:4
-- [Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition](https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition) — 01 Nov 2026 20:4
-- [Proofpoint Introduces Flex to Help Customers Invest with Confidence as Security Needs Evolve](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-introduces-flex-help-customers-invest-confidence-security-needs) — 28 Oct 2026 09:2
 
