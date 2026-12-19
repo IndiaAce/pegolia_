@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Ask HN: How are you securing your web apps these days?",
+    "link": "https://news.ycombinator.com/item?id=50968983",
+    "published": "2026-12-19T19:23:58Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Modern Problems Require Modern Solutions",
     "link": "https://news.ycombinator.com/item?id=50959200",
     "published": "2026-12-18T23:46:29Z"
@@ -172,11 +178,5 @@
     "title": "Show HN: Secure email infra for AI agents",
     "link": "https://blueping.dev/",
     "published": "2026-11-30T17:20:56Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Ask HN: Microsoft Safe Links Resolution",
-    "link": "https://news.ycombinator.com/item?id=50702123",
-    "published": "2026-11-30T16:41:34Z"
   }
 ]
