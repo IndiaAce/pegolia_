@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "PromptLayer AI provider API keys exposed and abused",
+    "link": "https://news.ycombinator.com/item?id=50975620",
+    "published": "2026-12-20T11:11:20Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Ask HN: How are you securing your web apps these days?",
     "link": "https://news.ycombinator.com/item?id=50968983",
     "published": "2026-12-19T19:23:58Z"
@@ -172,11 +178,5 @@
     "title": "State of email and domain security in the topk sites",
     "link": "https://httpfy.io/research/email-security-2026-12",
     "published": "2026-12-02T02:17:54Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Secure email infra for AI agents",
-    "link": "https://blueping.dev/",
-    "published": "2026-11-30T17:20:56Z"
   }
 ]

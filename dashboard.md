@@ -1,6 +1,7 @@
 # 🛡️ Email Security Trends – Updated 2026-12-20
 
 ## 📰 Hacker News
+- [PromptLayer AI provider API keys exposed and abused](https://news.ycombinator.com/item?id=50975620) — 2026-12-20T11:11
 - [Ask HN: How are you securing your web apps these days?](https://news.ycombinator.com/item?id=50968983) — 2026-12-19T19:23
 - [Modern Problems Require Modern Solutions](https://news.ycombinator.com/item?id=50959200) — 2026-12-18T23:46
 - [Ask HN: Freshbooks Outage, and Alternatives](https://news.ycombinator.com/item?id=50955234) — 2026-12-18T18:21
@@ -20,7 +21,6 @@
 - [OpenHands Cloud Security Incident (Dec 3, 2026)](https://news.ycombinator.com/item?id=50770897) — 2026-12-05T06:29
 - [Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude](https://github.com/gkasinath2020/dney-guard-chrome) — 2026-12-03T22:28
 - [State of email and domain security in the topk sites](https://httpfy.io/research/email-security-2026-12) — 2026-12-02T02:17
-- [Show HN: Secure email infra for AI agents](https://blueping.dev/) — 2026-11-30T17:20
 
 ## 📰 Proofpoint
 - [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire) — 16 Dec 2026 14:2
