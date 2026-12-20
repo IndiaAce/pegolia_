@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-19
+# 🛡️ Email Security Trends – Updated 2026-12-20
 
 ## 📰 Hacker News
 - [Ask HN: How are you securing your web apps these days?](https://news.ycombinator.com/item?id=50968983) — 2026-12-19T19:23
