@@ -13,6 +13,7 @@
 - [Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd) — 2026-12-16T13:10
 - [Show HN: Terno – a local email client for Mac, Windows and Linux](https://terno.app/) — 2026-12-15T20:20
 - [Sendwithus security incident affecting customer credentials](https://news.ycombinator.com/item?id=50907751) — 2026-12-15T17:24
+- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) — 2026-12-14T15:50
 - [Show HN: Self-hosted email security for mail you haven't read](https://dokimasia.dev) — 2026-12-11T09:50
 - [AI coding tools' co-author lines credit random GitHub users](https://news.ycombinator.com/item?id=50837099) — 2026-12-10T12:09
 - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
@@ -20,7 +21,6 @@
 - [Fraudulent MDM Enrollment](https://news.ycombinator.com/item?id=50780608) — 2026-12-06T03:25
 - [OpenHands Cloud Security Incident (Dec 3, 2026)](https://news.ycombinator.com/item?id=50770897) — 2026-12-05T06:29
 - [Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude](https://github.com/gkasinath2020/dney-guard-chrome) — 2026-12-03T22:28
-- [State of email and domain security in the topk sites](https://httpfy.io/research/email-security-2026-12) — 2026-12-02T02:17
 
 ## 📰 Proofpoint
 - [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire) — 16 Dec 2026 14:2
