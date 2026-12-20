@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+    "link": "https://lilt.work",
+    "published": "2026-12-20T15:12:17Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "PromptLayer AI provider API keys exposed and abused",
     "link": "https://news.ycombinator.com/item?id=50975620",
     "published": "2026-12-20T11:11:20Z"
@@ -124,12 +130,6 @@
     "title": "Sendwithus security incident affecting customer credentials",
     "link": "https://news.ycombinator.com/item?id=50907751",
     "published": "2026-12-15T17:24:40Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
-    "link": "https://news.ycombinator.com/item?id=50891739",
-    "published": "2026-12-14T15:50:47Z"
   },
   {
     "source": "Hacker News",

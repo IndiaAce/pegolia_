@@ -1,6 +1,7 @@
 # 🛡️ Email Security Trends – Updated 2026-12-20
 
 ## 📰 Hacker News
+- [Show HN: Self-hosted alternative to Muse and Claude Cowork](https://lilt.work) — 2026-12-20T15:12
 - [PromptLayer AI provider API keys exposed and abused](https://news.ycombinator.com/item?id=50975620) — 2026-12-20T11:11
 - [Ask HN: How are you securing your web apps these days?](https://news.ycombinator.com/item?id=50968983) — 2026-12-19T19:23
 - [Modern Problems Require Modern Solutions](https://news.ycombinator.com/item?id=50959200) — 2026-12-18T23:46
@@ -12,7 +13,6 @@
 - [Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd) — 2026-12-16T13:10
 - [Show HN: Terno – a local email client for Mac, Windows and Linux](https://terno.app/) — 2026-12-15T20:20
 - [Sendwithus security incident affecting customer credentials](https://news.ycombinator.com/item?id=50907751) — 2026-12-15T17:24
-- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) — 2026-12-14T15:50
 - [Show HN: Self-hosted email security for mail you haven't read](https://dokimasia.dev) — 2026-12-11T09:50
 - [AI coding tools' co-author lines credit random GitHub users](https://news.ycombinator.com/item?id=50837099) — 2026-12-10T12:09
 - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
