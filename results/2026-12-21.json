@@ -85,12 +85,6 @@
   },
   {
     "source": "Hacker News",
-    "title": "Ask HN: Freshbooks Outage, and Alternatives",
-    "link": "https://news.ycombinator.com/item?id=50955234",
-    "published": "2026-12-18T18:21:53Z"
-  },
-  {
-    "source": "Hacker News",
     "title": "Pipedream Workflows will not be restored",
     "link": "https://news.ycombinator.com/item?id=50943808",
     "published": "2026-12-17T22:24:27Z"
@@ -178,5 +172,11 @@
     "title": "Show HN: DNey Guard \u2013 Catch sensitive data before it goes to ChatGPT or Claude",
     "link": "https://github.com/gkasinath2020/dney-guard-chrome",
     "published": "2026-12-03T22:28:16Z"
+  },
+  {
+    "source": "Hacker News",
+    "title": "State of email and domain security in the topk sites",
+    "link": "https://httpfy.io/research/email-security-2026-12",
+    "published": "2026-12-02T02:17:54Z"
   }
 ]
