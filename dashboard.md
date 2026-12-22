@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-21
+# 🛡️ Email Security Trends – Updated 2026-12-22
 
 ## 📰 Hacker News
 - [Show HN: Self-hosted alternative to Muse and Claude Cowork](https://lilt.work) — 2026-12-20T15:12
