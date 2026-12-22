@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Tell HN: Azure Artifact Signing has blocked osquery OSS releases for 2 months",
+    "link": "https://news.ycombinator.com/item?id=51012217",
+    "published": "2026-12-22T19:49:53Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
     "link": "https://lilt.work",
     "published": "2026-12-20T15:12:17Z"
@@ -172,11 +178,5 @@
     "title": "Show HN: DNey Guard \u2013 Catch sensitive data before it goes to ChatGPT or Claude",
     "link": "https://github.com/gkasinath2020/dney-guard-chrome",
     "published": "2026-12-03T22:28:16Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "State of email and domain security in the topk sites",
-    "link": "https://httpfy.io/research/email-security-2026-12",
-    "published": "2026-12-02T02:17:54Z"
   }
 ]
