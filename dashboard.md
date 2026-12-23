@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-22
+# 🛡️ Email Security Trends – Updated 2026-12-23
 
 ## 📰 Hacker News
 - [Tell HN: Azure Artifact Signing has blocked osquery OSS releases for 2 months](https://news.ycombinator.com/item?id=51012217) — 2026-12-22T19:49
