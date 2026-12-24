@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-23
+# 🛡️ Email Security Trends – Updated 2026-12-24
 
 ## 📰 Hacker News
 - [Paddle was logging user's passwords](https://news.ycombinator.com/item?id=51023000) — 2026-12-23T13:45
