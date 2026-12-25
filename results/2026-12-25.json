@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "link": "https://news.ycombinator.com/item?id=51052163",
+    "published": "2026-12-25T18:11:04Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Paddle was logging user's passwords",
     "link": "https://news.ycombinator.com/item?id=51023000",
     "published": "2026-12-23T13:45:48Z"
@@ -172,11 +178,5 @@
     "title": "Fraudulent MDM Enrollment",
     "link": "https://news.ycombinator.com/item?id=50780608",
     "published": "2026-12-06T03:25:14Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "OpenHands Cloud Security Incident (Dec 3, 2026)",
-    "link": "https://news.ycombinator.com/item?id=50770897",
-    "published": "2026-12-05T06:29:36Z"
   }
 ]

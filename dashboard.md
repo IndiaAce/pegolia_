@@ -1,6 +1,7 @@
 # 🛡️ Email Security Trends – Updated 2026-12-25
 
 ## 📰 Hacker News
+- [AI is accelerating cyberattacks. The playbook looks familiar](https://news.ycombinator.com/item?id=51052163) — 2026-12-25T18:11
 - [Paddle was logging user's passwords](https://news.ycombinator.com/item?id=51023000) — 2026-12-23T13:45
 - [Tell HN: Azure Artifact Signing has blocked osquery OSS releases for 2 months](https://news.ycombinator.com/item?id=51012217) — 2026-12-22T19:49
 - [Show HN: Self-hosted alternative to Muse and Claude Cowork](https://lilt.work) — 2026-12-20T15:12
@@ -20,7 +21,6 @@
 - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
 - [Ask HN: Sorry, you have been blocked – Cloudflare](https://news.ycombinator.com/item?id=50820133) — 2026-12-09T08:37
 - [Fraudulent MDM Enrollment](https://news.ycombinator.com/item?id=50780608) — 2026-12-06T03:25
-- [OpenHands Cloud Security Incident (Dec 3, 2026)](https://news.ycombinator.com/item?id=50770897) — 2026-12-05T06:29
 
 ## 📰 Proofpoint
 - [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire) — 16 Dec 2026 14:2
