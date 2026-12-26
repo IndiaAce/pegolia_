@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-25
+# 🛡️ Email Security Trends – Updated 2026-12-26
 
 ## 📰 Hacker News
 - [AI is accelerating cyberattacks. The playbook looks familiar](https://news.ycombinator.com/item?id=51052163) — 2026-12-25T18:11
