@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-27
+# 🛡️ Email Security Trends – Updated 2026-12-28
 
 ## 📰 Hacker News
 - [Ask HN: How are you managing your anxiety around cyber incidents](https://news.ycombinator.com/item?id=51067049) — 2026-12-26T21:41
