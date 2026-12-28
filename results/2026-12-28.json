@@ -1,6 +1,12 @@
 [
   {
     "source": "Proofpoint",
+    "title": "Proofpoint Completes Acquisition of Varonis",
+    "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+    "published": "28 Dec 2026 06:00:00"
+  },
+  {
+    "source": "Proofpoint",
     "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
     "link": "https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire",
     "published": "16 Dec 2026 14:22:48"
@@ -52,18 +58,6 @@
     "title": "Designing for Resilience in the AI Era",
     "link": "https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era",
     "published": "18 Nov 2026 12:27:14"
-  },
-  {
-    "source": "Proofpoint",
-    "title": "As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears",
-    "link": "https://www.proofpoint.com/us/newsroom/news/trump-goes-china-ai-tensions-surge-amid-spying-and-safety-fears",
-    "published": "17 Nov 2026 12:31:14"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Ask HN: How are you managing your anxiety around cyber incidents",
-    "link": "https://news.ycombinator.com/item?id=51067049",
-    "published": "2026-12-26T21:41:36Z"
   },
   {
     "source": "Hacker News",
@@ -151,12 +145,6 @@
   },
   {
     "source": "Hacker News",
-    "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
-    "link": "https://news.ycombinator.com/item?id=50891739",
-    "published": "2026-12-14T15:50:47Z"
-  },
-  {
-    "source": "Hacker News",
     "title": "Show HN: Self-hosted email security for mail you haven't read",
     "link": "https://dokimasia.dev",
     "published": "2026-12-11T09:50:37Z"
@@ -178,5 +166,17 @@
     "title": "Ask HN: Sorry, you have been blocked \u2013 Cloudflare",
     "link": "https://news.ycombinator.com/item?id=50820133",
     "published": "2026-12-09T08:37:47Z"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Fraudulent MDM Enrollment",
+    "link": "https://news.ycombinator.com/item?id=50780608",
+    "published": "2026-12-06T03:25:14Z"
+  },
+  {
+    "source": "Hacker News",
+    "title": "OpenHands Cloud Security Incident (Dec 3, 2026)",
+    "link": "https://news.ycombinator.com/item?id=50770897",
+    "published": "2026-12-05T06:29:36Z"
   }
 ]
