@@ -1,6 +1,7 @@
-# 🛡️ Email Security Trends – Updated 2026-12-28
+# 🛡️ Email Security Trends – Updated 2026-12-29
 
 ## 📰 Hacker News
+- [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) — 2026-12-28T17:59
 - [AI is accelerating cyberattacks. The playbook looks familiar](https://news.ycombinator.com/item?id=51052163) — 2026-12-25T18:11
 - [Paddle was logging user's passwords](https://news.ycombinator.com/item?id=51023000) — 2026-12-23T13:45
 - [Tell HN: Azure Artifact Signing has blocked osquery OSS releases for 2 months](https://news.ycombinator.com/item?id=51012217) — 2026-12-22T19:49
@@ -15,12 +16,11 @@
 - [Show HN: I made a Gmail extension that finds out the person behind an email](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd) — 2026-12-16T13:10
 - [Show HN: Terno – a local email client for Mac, Windows and Linux](https://terno.app/) — 2026-12-15T20:20
 - [Sendwithus security incident affecting customer credentials](https://news.ycombinator.com/item?id=50907751) — 2026-12-15T17:24
+- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) — 2026-12-14T15:50
 - [Show HN: Self-hosted email security for mail you haven't read](https://dokimasia.dev) — 2026-12-11T09:50
 - [AI coding tools' co-author lines credit random GitHub users](https://news.ycombinator.com/item?id=50837099) — 2026-12-10T12:09
 - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
 - [Ask HN: Sorry, you have been blocked – Cloudflare](https://news.ycombinator.com/item?id=50820133) — 2026-12-09T08:37
-- [Fraudulent MDM Enrollment](https://news.ycombinator.com/item?id=50780608) — 2026-12-06T03:25
-- [OpenHands Cloud Security Incident (Dec 3, 2026)](https://news.ycombinator.com/item?id=50770897) — 2026-12-05T06:29
 
 ## 📰 Proofpoint
 - [Proofpoint Completes Acquisition of Varonis](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis) — 28 Dec 2026 06:0
