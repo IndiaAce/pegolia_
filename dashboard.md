@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-30
+# 🛡️ Email Security Trends – Updated 2026-12-31
 
 ## 📰 Hacker News
 - [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) — 2026-12-28T17:59
