@@ -61,6 +61,12 @@
   },
   {
     "source": "Hacker News",
+    "title": "Tell HN: Security Incident at Zoho",
+    "link": "https://news.ycombinator.com/item?id=51130131",
+    "published": "2026-12-31T08:43:54Z"
+  },
+  {
+    "source": "Hacker News",
     "title": "Please just email me security reports",
     "link": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
     "published": "2026-12-28T17:59:07Z"
@@ -172,11 +178,5 @@
     "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
     "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
     "published": "2026-12-10T00:10:33Z"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Ask HN: Sorry, you have been blocked \u2013 Cloudflare",
-    "link": "https://news.ycombinator.com/item?id=50820133",
-    "published": "2026-12-09T08:37:47Z"
   }
 ]

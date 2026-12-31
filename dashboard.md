@@ -1,6 +1,7 @@
 # 🛡️ Email Security Trends – Updated 2026-12-31
 
 ## 📰 Hacker News
+- [Tell HN: Security Incident at Zoho](https://news.ycombinator.com/item?id=51130131) — 2026-12-31T08:43
 - [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) — 2026-12-28T17:59
 - [AI is accelerating cyberattacks. The playbook looks familiar](https://news.ycombinator.com/item?id=51052163) — 2026-12-25T18:11
 - [Paddle was logging user's passwords](https://news.ycombinator.com/item?id=51023000) — 2026-12-23T13:45
@@ -20,7 +21,6 @@
 - [Show HN: Self-hosted email security for mail you haven't read](https://dokimasia.dev) — 2026-12-11T09:50
 - [AI coding tools' co-author lines credit random GitHub users](https://news.ycombinator.com/item?id=50837099) — 2026-12-10T12:09
 - [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 2026-12-10T00:10
-- [Ask HN: Sorry, you have been blocked – Cloudflare](https://news.ycombinator.com/item?id=50820133) — 2026-12-09T08:37
 
 ## 📰 Proofpoint
 - [Proofpoint Completes Acquisition of Varonis](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis) — 28 Dec 2026 06:0
