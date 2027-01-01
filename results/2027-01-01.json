@@ -157,12 +157,6 @@
   },
   {
     "source": "Hacker News",
-    "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
-    "link": "https://news.ycombinator.com/item?id=50891739",
-    "published": "2026-12-14T15:50:47Z"
-  },
-  {
-    "source": "Hacker News",
     "title": "Show HN: Self-hosted email security for mail you haven't read",
     "link": "https://dokimasia.dev",
     "published": "2026-12-11T09:50:37Z"
@@ -178,5 +172,11 @@
     "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
     "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
     "published": "2026-12-10T00:10:33Z"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Ask HN: Sorry, you have been blocked \u2013 Cloudflare",
+    "link": "https://news.ycombinator.com/item?id=50820133",
+    "published": "2026-12-09T08:37:47Z"
   }
 ]
