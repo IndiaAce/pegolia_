@@ -1,4 +1,4 @@
-# 🛡️ Email Security Trends – Updated 2026-12-31
+# 🛡️ Email Security Trends – Updated 2027-01-01
 
 ## 📰 Hacker News
 - [Tell HN: Security Incident at Zoho](https://news.ycombinator.com/item?id=51130131) — 2026-12-31T08:43
